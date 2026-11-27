@@ -1,21 +1,34 @@
-## 👋 Hi, I’m Paula
+# Hi, I’m Paula 👋
 
-I work across Technical Recruiting, Customer Success, and HR — helping teams hire, support, and retain great people.  
-I recruit for a wide range of technical roles and focus on creating clear, human-centered processes that make hiring and collaboration smoother for everyone.
+**Founder of Saphio | Talent, people & the future of work**
 
-### 💼 What I do
-- Technical Recruiting across multiple areas (software, product, data, QA, infrastructure and more)
-- Customer Success and client relationship management
-- HR operations, onboarding, and people processes
-- Candidate experience, communication, and interview coordination
+I work at the intersection of people, technology, and work. Through [Saphio](https://saphio.eu), I support companies in finding talent that fits their roles and teams, and help professionals navigate career transitions.
 
-### 🌍 Where I’m based
-Lisbon, Portugal — supporting hiring locally and internationally.
+My background spans technical recruiting, customer success, and HR. I’m especially interested in how we can make hiring and working life more thoughtful, effective, and human.
 
-### 🤝 How I work
-I value clarity, structure, and empathy.  
-I believe great hiring comes from honest communication and strong partnerships between candidates, teams, and recruiters.
+## About Saphio
 
-### 📫 Let’s connect
-- **LinkedIn:** https://www.linkedin.com/in/paulanog/
-- **Email:** paula@gapstars.net
+Saphio is a recruiter-led talent and career consultancy connecting companies and professionals. It supports companies with recruitment and people processes, and professionals navigating their next career move.
+
+🌐 [Visit saphio.eu](https://saphio.eu)  
+💻 [Explore the Saphio repository](https://github.com/paulaishiringtech/saphio)
+
+## What I’m interested in
+
+- The future of work and workforce intelligence
+- People analytics, employee experience, and change management
+- People and culture, hiring, and finding the right talent for a team
+- Supporting people through career changes
+- Community building
+- AI and vibe coding
+- Health, longevity, and sports management
+
+I’m drawn to projects that bring people, technology, and meaningful work together — whether through better hiring, career support, useful tools, or strong communities.
+
+## Based in
+Lisbon and Berlin.
+
+## Let’s connect
+- **LinkedIn:** [linkedin.com/in/paulanog](https://www.linkedin.com/in/paulanog/)
+- **Email:** [paulanogueirauff@gmail.com](mailto:paulanogueirauff@gmail.com)
+  
